@@ -1,2 +1,135 @@
-body { font-family: system-ui, sans-serif; margin: 24px; }
-label { display: block; margin-bottom: 8px; }
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  background: #f8f9fa;
+  color: #1a1a1a;
+}
+label { display: block; margin-bottom: 10px; }
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 14px 32px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+.brand {
+  color: #b3121b;
+  font-weight: 700;
+  font-size: 18px;
+}
+.nav {
+  display: flex;
+  gap: 24px;
+}
+.nav-item {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 6px 2px;
+  font-size: 15px;
+  cursor: pointer;
+  color: #374151;
+}
+.nav-item.active {
+  color: #b3121b;
+  font-weight: 600;
+  border-bottom-color: #b3121b;
+}
+
+.content {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 28px 32px;
+}
+.content h1 {
+  margin: 0 0 20px;
+  font-size: 26px;
+}
+
+.filter-bar {
+  margin-bottom: 20px;
+}
+.date-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.card-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+}
+.card-meta, .card-slot {
+  margin: 0;
+  font-size: 14px;
+  color: #4b5563;
+}
+.card-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.btn-primary {
+  margin-top: 8px;
+  align-self: flex-start;
+  background: #b3121b;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-outline {
+  margin-top: 8px;
+  align-self: flex-start;
+  background: #ffffff;
+  color: #b3121b;
+  border: 1px solid #b3121b;
+  border-radius: 8px;
+  padding: 7px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.badge-active {
+  background: #dcfce7;
+  color: #166534;
+}
+.badge-cancelled {
+  background: #e5e7eb;
+  color: #4b5563;
+}
